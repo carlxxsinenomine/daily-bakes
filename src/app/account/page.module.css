@@ -1,0 +1,205 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--stack-md) var(--gutter);
+}
+
+.container {
+  width: 100%;
+  max-width: 600px;
+}
+
+.card {
+  width: 100%;
+  padding: 48px;
+  background-color: var(--surface-container-lowest);
+  border: 1px solid var(--outline-variant);
+}
+
+.header {
+  margin-bottom: 48px;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--primary);
+}
+
+.subtitle {
+  font-size: 16px;
+  color: var(--on-surface-variant);
+}
+
+.section {
+  margin-bottom: 48px;
+}
+
+.sectionTitle {
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--on-surface);
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--outline-variant);
+}
+
+.infoGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.infoItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--outline-variant);
+}
+
+.infoItem:last-child {
+  border-bottom: none;
+}
+
+.infoLabel {
+  font-size: 14px;
+  color: var(--on-surface-variant);
+}
+
+.infoValue {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--on-surface);
+}
+
+.statusBox {
+  padding: 24px;
+  background-color: var(--surface);
+  border: 1px solid var(--outline-variant);
+}
+
+.statusBadge {
+  display: inline-block;
+  padding: 8px 16px;
+  background-color: var(--primary);
+  color: var(--on-primary);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.freeBadge {
+  background-color: var(--surface-container-high);
+  color: var(--on-surface);
+}
+
+.statusText {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--on-surface-variant);
+  margin-bottom: 16px;
+}
+
+.upgradeButton {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: var(--primary);
+  color: var(--on-primary);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.upgradeButton:hover {
+  background-color: var(--secondary);
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-top: 32px;
+  border-top: 1px solid var(--outline-variant);
+}
+
+.logoutButton {
+  padding: 16px 24px;
+  background-color: transparent;
+  color: var(--primary);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border: 1px solid var(--primary);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.logoutButton:hover {
+  background-color: var(--primary);
+  color: var(--on-primary);
+}
+
+.backLink {
+  display: block;
+  padding: 16px 24px;
+  background-color: var(--surface);
+  color: var(--on-surface);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-align: center;
+  text-decoration: none;
+  border: 1px solid var(--outline-variant);
+  transition: all 0.2s ease;
+}
+
+.backLink:hover {
+  background-color: var(--surface-container);
+}
+
+.loginButton {
+  display: inline-block;
+  padding: 16px 24px;
+  background-color: var(--primary);
+  color: var(--on-primary);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+  margin-top: 32px;
+}
+
+.loginButton:hover {
+  background-color: var(--secondary);
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 32px 24px;
+  }
+
+  .title {
+    font-size: 28px;
+  }
+
+  .infoItem {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+}

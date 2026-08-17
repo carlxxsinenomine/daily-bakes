@@ -1,0 +1,276 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--stack-md) var(--gutter);
+}
+
+.container {
+  width: 100%;
+  max-width: 440px;
+}
+
+.formContainer {
+  width: 100%;
+  padding: 48px;
+  background-color: var(--surface-container-lowest);
+  border: 1px solid var(--outline-variant);
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--primary);
+  text-align: center;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: var(--on-surface-variant);
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.priceBox {
+  padding: 24px;
+  background-color: var(--surface);
+  border: 1px solid var(--outline-variant);
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.priceLabel {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--on-surface-variant);
+  margin-bottom: 8px;
+}
+
+.price {
+  font-size: 48px;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+
+.priceNote {
+  font-size: 14px;
+  color: var(--on-surface-variant);
+}
+
+.error {
+  padding: 12px 16px;
+  background-color: var(--error-container);
+  color: var(--on-error-container);
+  font-size: 14px;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.label {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--on-surface);
+}
+
+.input {
+  padding: 16px;
+  border: 1px solid var(--outline-variant);
+  background-color: var(--surface);
+  font-size: 16px;
+  color: var(--on-surface);
+  transition: border-color 0.2s ease;
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.input::placeholder {
+  color: var(--outline);
+}
+
+.submitButton {
+  padding: 16px 24px;
+  background-color: var(--primary);
+  color: var(--on-primary);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  margin-top: 8px;
+}
+
+.submitButton:hover:not(:disabled) {
+  background-color: var(--secondary);
+}
+
+.submitButton:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.secureNote {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 24px;
+  font-size: 12px;
+  color: var(--on-surface-variant);
+}
+
+.lockIcon {
+  font-size: 14px;
+}
+
+.footer {
+  margin-top: 32px;
+  text-align: center;
+  padding-top: 24px;
+  border-top: 1px solid var(--outline-variant);
+}
+
+.footerText {
+  font-size: 14px;
+  color: var(--on-surface-variant);
+}
+
+.footerLink {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.footerLink:hover {
+  text-decoration: underline;
+}
+
+.authButtons {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.loginButton {
+  display: block;
+  padding: 16px 24px;
+  background-color: var(--primary);
+  color: var(--on-primary);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.loginButton:hover {
+  background-color: var(--secondary);
+}
+
+.signupButton {
+  display: block;
+  padding: 16px 24px;
+  background-color: transparent;
+  color: var(--primary);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-align: center;
+  text-decoration: none;
+  border: 1px solid var(--primary);
+  transition: all 0.2s ease;
+}
+
+.signupButton:hover {
+  background-color: var(--surface-container);
+}
+
+.backButton {
+  display: block;
+  padding: 16px 24px;
+  background-color: var(--primary);
+  color: var(--on-primary);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+  margin-top: 32px;
+}
+
+.backButton:hover {
+  background-color: var(--secondary);
+}
+
+.successIcon {
+  width: 64px;
+  height: 64px;
+  background-color: var(--primary);
+  color: var(--on-primary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  margin: 0 auto 24px;
+}
+
+.redirectText {
+  font-size: 14px;
+  color: var(--on-surface-variant);
+  margin-top: 16px;
+}
+
+@media (max-width: 480px) {
+  .formContainer {
+    padding: 32px 24px;
+  }
+
+  .title {
+    font-size: 28px;
+  }
+
+  .price {
+    font-size: 40px;
+  }
+
+  .row {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
